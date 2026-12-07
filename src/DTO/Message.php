@@ -6,7 +6,7 @@ class Message
 {
     public function __construct(
         public readonly int $id,
-        public readonly int $channel_provider_id,
+        public readonly string $channel_provider_id,
         public readonly int $message_status_id,
         public readonly string $created_user_id,
         public readonly int $attempts,

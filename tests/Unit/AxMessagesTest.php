@@ -111,7 +111,7 @@ class AxMessagesTest extends TestCase
 
         $this->assertInstanceOf(Message::class, $message);
         $this->assertEquals(1, $message->id);
-        $this->assertEquals(1, $message->channel_provider_id);
+        $this->assertEquals('9f1b2c34-5d6e-4f70-8a9b-0c1d2e3f4a5b', $message->channel_provider_id);
         $this->assertEquals(1, $message->message_status_id);
         $this->assertEquals('1', $message->created_user_id);
         $this->assertEquals(1, $message->attempts);

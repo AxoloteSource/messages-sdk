@@ -46,7 +46,7 @@ class SendWhatsapp extends AxMessagesBase
             'message' => null,
             'data' => [
                 'id' => 1,
-                'channel_provider_id' => 1,
+                'channel_provider_id' => '9f1b2c34-5d6e-4f70-8a9b-0c1d2e3f4a5b',
                 'message_status_id' => 1,
                 'created_user_id' => '1',
                 'attempts' => 1,
