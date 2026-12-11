@@ -9,6 +9,7 @@ use AxoloteSource\MessagesSdk\Clases\Providers;
 use AxoloteSource\MessagesSdk\Clases\ReplicateUrls;
 use AxoloteSource\MessagesSdk\Clases\SendEmail;
 use AxoloteSource\MessagesSdk\Clases\SendPushNotification;
+use AxoloteSource\MessagesSdk\Clases\SendSms;
 use AxoloteSource\MessagesSdk\Clases\SendWhatsapp;
 use AxoloteSource\MessagesSdk\DTO\Message;
 
@@ -24,6 +25,11 @@ class AxMessages
     public static function email(): SendEmail
     {
         return new SendEmail;
+    }
+
+    public static function sms(): SendSms
+    {
+        return new SendSms;
     }
 
     public static function pushNotification(): SendPushNotification

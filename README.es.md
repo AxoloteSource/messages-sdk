@@ -1,6 +1,6 @@
 # Messages SDK
 
-SDK para la integración con el servicio de mensajería AxMessages de Axolote Source. Esta librería facilita el envío de mensajes de WhatsApp, correos electrónicos y notificaciones push, así como la lectura de mensajes entrantes de WhatsApp, desde aplicaciones Laravel.
+SDK para la integración con el servicio de mensajería AxMessages de Axolote Source. Esta librería facilita el envío de mensajes de WhatsApp, SMS, correos electrónicos y notificaciones push, así como la lectura de mensajes entrantes de WhatsApp, desde aplicaciones Laravel.
 
 ## Índice
 
@@ -10,6 +10,7 @@ SDK para la integración con el servicio de mensajería AxMessages de Axolote So
 - [Uso](#uso)
   - [Enviar WhatsApp con Plantilla](#enviar-whatsapp-con-plantilla)
   - [Enviar Correo Electrónico con Plantilla](#enviar-correo-electrónico-con-plantilla)
+  - [Enviar SMS](#enviar-sms)
   - [Enviar Notificación Push](#enviar-notificación-push)
   - [Mostrar Notificación Push](#mostrar-notificación-push)
   - [Crear Notificación Push](#crear-notificación-push)
@@ -115,6 +116,21 @@ O mediante la instancia:
 
 ```php
 $response = AxMessages::sendEmail()->template($data);
+```
+
+### Enviar SMS
+
+Para enviar un SMS de texto plano, utiliza el método `sms()`:
+
+```php
+use AxoloteSource\MessagesSdk\AxMessages;
+
+$response = AxMessages::sms()->send('+5213121234567', 'Tu código de verificación es 483921');
+
+if ($response) {
+    // Mensaje enviado correctamente
+    echo $response->id;
+}
 ```
 
 ### Enviar Notificación Push
